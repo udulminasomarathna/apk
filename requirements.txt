@@ -1,0 +1,6 @@
+groq
+kivy==2.3.1
+plyer
+# Optional desktop extras:
+# SpeechRecognition
+# pyttsx3
